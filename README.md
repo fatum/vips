@@ -1,3 +1,5 @@
+
+
 # Vips
 
 TODO: Write a gem description
@@ -18,7 +20,7 @@ Or install it yourself as:
 
 ## Usage
 
-TODO: Write usage instructions here
+Use `Vips::Extractor#extract_blocks!` to extract blocks from a prepared DOM.
 
 ## Contributing
 
